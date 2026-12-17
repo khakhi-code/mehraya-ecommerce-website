@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="ShopVue product">
+  <rect width="600" height="600" fill="#efece7"/>
+  <circle cx="300" cy="272" r="188" fill="#ffffff" opacity="0.5"/>
+  
+    <rect x="182" y="182" width="236" height="200" rx="16" fill="#33302c" opacity="0.9"/>
+    <circle cx="300" cy="282" r="52" fill="#938c82" opacity="0.4"/>
+  <text x="300" y="486" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="19" letter-spacing="5" fill="#33302c" opacity="0.5">SHOPVUE</text>
+  <text x="300" y="524" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="15" letter-spacing="1.5" fill="#33302c" opacity="0.32">SHOPVUE</text>
+</svg>

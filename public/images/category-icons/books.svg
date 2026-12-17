@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Books">
+  <rect width="600" height="600" fill="#f1ece3"/>
+  <circle cx="300" cy="272" r="188" fill="#ffffff" opacity="0.5"/>
+  
+    <path d="M300 172 Q232 150 176 168 V376 Q232 358 300 380 Q368 358 424 376 V168 Q368 150 300 172 Z"
+          fill="#382f2a" opacity="0.9"/>
+    <path d="M300 172 V380" stroke="#9c8974" stroke-width="6"/>
+  <text x="300" y="486" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="19" letter-spacing="5" fill="#382f2a" opacity="0.5">BOOKS</text>
+  <text x="300" y="524" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="15" letter-spacing="1.5" fill="#382f2a" opacity="0.32">SHOPVUE</text>
+</svg>

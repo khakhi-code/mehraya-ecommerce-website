@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="ShopVue product in use">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efece7"/>
+      <stop offset="100%" stop-color="#938c82" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="566" rx="196" ry="30" fill="#33302c" opacity="0.12"/>
+  <circle cx="300" cy="168" r="66" fill="#33302c" opacity="0.85"/>
+  <path d="M300 244 Q408 258 430 396 Q436 470 424 566 H176 Q164 470 170 396 Q192 258 300 244 Z"
+        fill="#33302c" opacity="0.85"/>
+  <path d="M300 244 V566" stroke="#efece7" stroke-width="3" opacity="0.25"/>
+  <g transform="translate(300 372) scale(0.42) translate(-300 -278)">
+    
+    <rect x="182" y="182" width="236" height="200" rx="16" fill="#efece7" opacity="0.9"/>
+    <circle cx="300" cy="282" r="52" fill="#ffffff" opacity="0.4"/>
+  </g>
+  <text x="300" y="60" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="17" letter-spacing="6" fill="#33302c" opacity="0.55">IN CAMPAIGN</text>
+</svg>

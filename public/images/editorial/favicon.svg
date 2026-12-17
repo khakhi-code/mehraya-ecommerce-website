@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MEHRAYA">
+  <!-- Monochrome mark matching the serif letterspaced header wordmark:
+       the header ink colour as ground, paper white letter. The ground was
+       #14161a (a blue-black) and is now the warm espresso the announcement
+       strip uses, so the tab icon matches the site palette.
+       (No double hyphens in here: XML comments forbid them.) -->
+  <rect width="64" height="64" rx="10" fill="#1c1714"/>
+  <text x="32" y="45"
+        font-family="Cormorant Garamond, Georgia, 'Times New Roman', serif"
+        font-size="38" font-weight="600" letter-spacing="1"
+        text-anchor="middle" fill="#fbf7f1">M</text>
+</svg>

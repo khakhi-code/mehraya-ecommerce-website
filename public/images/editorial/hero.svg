@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Featured product in use">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0ebe4"/>
+      <stop offset="100%" stop-color="#a3907e" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="566" rx="196" ry="30" fill="#3a3330" opacity="0.12"/>
+  <circle cx="300" cy="168" r="66" fill="#3a3330" opacity="0.85"/>
+  <path d="M300 244 Q408 258 430 396 Q436 470 424 566 H176 Q164 470 170 396 Q192 258 300 244 Z"
+        fill="#3a3330" opacity="0.85"/>
+  <path d="M300 244 V566" stroke="#f0ebe4" stroke-width="3" opacity="0.25"/>
+  <g transform="translate(300 372) scale(0.42) translate(-300 -278)">
+    
+    <path d="M230 150 L300 185 L370 150 L430 195 L400 240 L392 400 L208 400 L200 240 L170 195 Z"
+          fill="#f0ebe4" opacity="0.9"/>
+    <path d="M264 152 Q300 205 336 152" fill="none" stroke="#ffffff" stroke-width="7"/>
+  </g>
+  <text x="300" y="60" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="17" letter-spacing="6" fill="#3a3330" opacity="0.55">IN CAMPAIGN</text>
+</svg>
